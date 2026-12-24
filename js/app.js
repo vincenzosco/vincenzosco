@@ -347,8 +347,18 @@
     });
   }
 
-  /* ---------- Init ---------- */
-  setLang(currentLang);
+function aggiornaContatori() {
+  const annoInizio = 2025;
+  const anni = Math.max(1, new Date().getFullYear() - annoInizio);
+  const elYears = document.getElementById('aboutYears');
+  const elApps = document.getElementById('aboutApps');
+  if (elYears) elYears.textContent = anni;
+  if (elApps) elApps.textContent = '2';
+}
+
+/* ---------- Init ---------- */
+setLang(currentLang);
+aggiornaContatori();
 })();
 
 function escapeHtml(str) {

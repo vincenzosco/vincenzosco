@@ -9,7 +9,7 @@ const I18N = {
     cta: { contact: 'Contattami' },
     hero: {
       badge: 'Disponibile per nuovi progetti',
-      sub: { it: 'Sviluppo app mobile e prodotti full stack. Creo esperienze digitali belle, veloci e che funzionano davvero.', en: 'I build mobile apps and full-stack products. Beautiful, fast digital experiences that actually work.' },
+      sub: { it: 'Sviluppo app mobile e prodotti digitali. Trasformo idee in esperienze che le persone usano davvero.', en: 'I build mobile apps and digital products. I turn ideas into experiences people really use.' },
       cta1: 'Vedi i progetti', cta2: 'Scrivimi', scroll: 'Scorri per scoprire di più'
     },
     about: {
@@ -22,12 +22,12 @@ const I18N = {
     skills: { title: 'Competenze', sub: { it: 'Gli strumenti che uso ogni giorno per costruire prodotti digitali.', en: 'The tools I use every day to build digital products.' },
       mobile: 'Mobile App', fullstack: 'Full Stack', tools: 'Tool & DevOps' },
     skill: { flutter: 'Flutter / Dart', reactnative: 'React Native', swift: 'Swift / SwiftUI', kotlin: 'Kotlin / Android', dart: 'Dart', node: 'Node.js', react: 'React', typescript: 'TypeScript', python: 'Python', postgres: 'PostgreSQL' },
-    tool: { git: 'Git', docker: 'Docker', github: 'GitHub Actions', figma: 'Figma', vscode: 'VS Code', linux: 'Linux', firebase: 'Firebase', blender: 'Blender' },
+    tool: { git: 'Git', docker: 'Docker', github: 'GitHub Actions', vscode: 'VS Code', linux: 'Linux', firebase: 'Firebase' },
     projects: { title: 'Progetti', sub: { it: 'Alcune delle app mobile e dei prodotti web che ho realizzato.', en: 'Some of the mobile apps and web products I have built.' }, cta: { it: 'Vedi progetto', en: 'See project' } },
     filter: { all: 'Tutti', mobile: 'Mobile', web: 'Web' },
     exp: { title: 'Esperienza', sub: { it: 'Il mio percorso professionale.', en: 'My professional journey.' } },
     contact: { title: 'Contattami', text: { it: 'Hai un\'idea per un\'app mobile o un prodotto web? Scrivimi, parliamone insieme.', en: 'Have an idea for a mobile app or a web product? Write to me, let\'s talk about it.' },
-      email: 'Email', emailVal: 'vincenzo@example.com', github: 'GitHub', linkedin: 'LinkedIn', phone: 'Mobile', phoneVal: '+39 3XX XXX XXXX' },
+      email: 'Email', emailVal: 'scopacasa.vincenzo@proton.me', github: 'GitHub', linkedin: 'LinkedIn', phone: 'Mobile', phoneVal: '+39 3XX XXX XXXX' },
     form: { name: 'Nome', email: 'Email', subject: 'Oggetto', message: 'Messaggio', send: 'Invia messaggio' },
     footer: { text: 'Sviluppatore mobile e full stack. Realizzato con passione.', lang: 'Italiano · English' }
   },
@@ -36,7 +36,7 @@ const I18N = {
     cta: { contact: 'Contact me' },
     hero: {
       badge: 'Available for new projects',
-      sub: { it: 'Sviluppo app mobile e prodotti full stack. Creo esperienze digitali belle, veloci e che funzionano davvero.', en: 'I build mobile apps and full-stack products. Beautiful, fast digital experiences that actually work.' },
+      sub: { it: 'Sviluppo app mobile e prodotti digitali. Trasformo idee in esperienze che le persone usano davvero.', en: 'I build mobile apps and digital products. I turn ideas into experiences people really use.' },
       cta1: 'See projects', cta2: 'Write me', scroll: 'Scroll to discover more'
     },
     about: {
@@ -49,12 +49,12 @@ const I18N = {
     skills: { title: 'Skills', sub: { it: 'Gli strumenti che uso ogni giorno per costruire prodotti digitali.', en: 'The tools I use every day to build digital products.' },
       mobile: 'Mobile Apps', fullstack: 'Full Stack', tools: 'Tools & DevOps' },
     skill: { flutter: 'Flutter / Dart', reactnative: 'React Native', swift: 'Swift / SwiftUI', kotlin: 'Kotlin / Android', dart: 'Dart', node: 'Node.js', react: 'React', typescript: 'TypeScript', python: 'Python', postgres: 'PostgreSQL' },
-    tool: { git: 'Git', docker: 'Docker', github: 'GitHub Actions', figma: 'Figma', vscode: 'VS Code', linux: 'Linux', firebase: 'Firebase', blender: 'Blender' },
+    tool: { git: 'Git', docker: 'Docker', github: 'GitHub Actions', vscode: 'VS Code', linux: 'Linux', firebase: 'Firebase' },
     projects: { title: 'Projects', sub: { it: 'Alcune delle app mobile e dei prodotti web che ho realizzato.', en: 'Some of the mobile apps and web products I have built.' }, cta: { it: 'Vedi progetto', en: 'See project' } },
     filter: { all: 'All', mobile: 'Mobile', web: 'Web' },
     exp: { title: 'Experience', sub: { it: 'Il mio percorso professionale.', en: 'My professional journey.' } },
     contact: { title: 'Contact me', text: { it: 'Hai un\'idea per un\'app mobile o un prodotto web? Scrivimi, parliamone insieme.', en: 'Have an idea for a mobile app or a web product? Write to me, let\'s talk about it.' },
-      email: 'Email', emailVal: 'vincenzo@example.com', github: 'GitHub', linkedin: 'LinkedIn', phone: 'Mobile', phoneVal: '+39 3XX XXX XXXX' },
+      email: 'Email', emailVal: 'scopacasa.vincenzo@proton.me', github: 'GitHub', linkedin: 'LinkedIn', phone: 'Mobile', phoneVal: '+39 3XX XXX XXXX' },
     form: { name: 'Name', email: 'Email', subject: 'Subject', message: 'Message', send: 'Send message' },
     footer: { text: 'Mobile and full stack developer. Built with passion.', lang: 'Italiano · English' }
   }
