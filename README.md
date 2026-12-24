@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/vincenzosco">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=1BA1E2&center=true&vCenter=true&width=520&height=40&lines=App+developer+from+Italy;Windows+Phone+8.1+and+10+Mobile;Still+tinkering+with+Windows+Phone" alt="Typing animation: app developer from Italy, Windows Phone 8.1 and 10 Mobile, still tinkering with Windows Phone">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=1BA1E2&center=true&vCenter=true&width=520&height=40&lines=App+developer+from+Italy;Windows+Phone+8.1+and+10+Mobile;Still+tinkering+with+Windows+Phone" alt="Typing animation: app developer from Italy, Windows Phone 8.1 and Windows Phone 10 Mobile">
   </a>
 </p>
 
